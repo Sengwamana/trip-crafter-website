@@ -1,0 +1,1169 @@
+<!doctype html>
+<!--
+  Trip Crafter — professional tour operator, Rwanda & East Africa.
+  Layout system from the free 8B template: https://8b.com/templates/spotted/ · https://github.com/8bsite/modeling-agency-website-template
+  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
+  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
+  GSAP build (GSAP, ScrollTrigger, Lenis). Structure is the template's; content, colours and type are the site's.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trip Crafter — Professional Tour Operator in Rwanda &amp; East Africa</title>
+<meta name="description" content="Travel Rwanda and East Africa with Trip Crafter, a professional tour operator. Gorilla trekking, safari, culture, rainforest and lake journeys, planned around you.">
+<meta name="generator" content="8B Templates">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trip Crafter — Professional Tour Operator in Rwanda &amp; East Africa">
+<meta property="og:description" content="Landscapes, wildlife, culture and hidden treasures of Rwanda and East Africa, guided by Trip Crafter. Private tours and personalised itineraries.">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23f59e0b'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%230f172b'%3EB%3C%2Ftext%3E%3C%2Fsvg%3E" data-8b-placeholder="favicon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap">
+<style data-8b-part="layers">
+@layer tokens, base, atoms, layout, sections, scenes;
+</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #f7f3ee;
+  --color-2: #0f172b;
+  --color-3: #f59e0b;
+  --color-4: #ffffff;
+  --color-5: #64748b;
+  --color-6: #fdeccd;
+  --color-7: #94a3b8;
+  --color-8: #e2e8f0;
+  --font-1: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-2: "DM Serif Display", "Times New Roman", Georgia, serif;
+  --radius-1: 12px;
+  --radius-2: 999px;
+  --radius-3: 8px;
+  --shadow-1: 0 0 0 7px color-mix(in srgb, var(--color-3) 35%, transparent);
+  --space-1: clamp(16px, 2.6vw, 34px);
+  --space-2: clamp(80px, 11vw, 150px);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-1); font-size: 16px; line-height: 1.55; font-weight: 400; font-stretch: 100%; overflow-x: clip; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--color-2); outline-offset: 3px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html.lenis, html.lenis body { height: auto; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+}
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-1); font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: -0.006em; word-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-text-2 { font-family: var(--font-2); font-size: clamp(38px, 5vw, 78px); font-weight: 400; line-height: 1; letter-spacing: -0.03em; word-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-text-3 { font-family: var(--font-2); font-size: clamp(30px, 4vw, 56px); font-weight: 400; line-height: 1.05; letter-spacing: -0.025em; word-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-text-4 { font-family: var(--font-1); font-size: 11px; font-weight: 500; line-height: 1.35; letter-spacing: 0.14em; text-transform: uppercase; font-style: normal; }
+
+.m-text-5 { font-family: var(--font-1); font-size: clamp(17px, 1.45vw, 21px); font-weight: 400; line-height: 1.25; letter-spacing: -0.01em; word-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-btn, .m-btn-2, .m-btn-3 { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: 14px; border: 0; border-radius: var(--radius-2); font-family: var(--font-1); font-weight: 500; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; font-style: normal; text-decoration: none; cursor: pointer; transition: color .35s ease; }
+.m-btn { padding: 15px 18px 15px 22px; font-size: 12.5px; background: var(--color-2); color: var(--color-4); }
+.m-btn::before, .m-btn-2::before, .m-btn-3::before { content: ""; position: absolute; z-index: -1; right: 16px; top: 50%; width: 20px; height: 20px; margin-top: -10px; border-radius: 50%; transform: scale(0); transition: transform .55s cubic-bezier(.2, .7, .2, 1); }
+.m-btn::before { background: var(--color-3); }
+.m-btn__icon, .m-btn-2__icon { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; flex: none; }
+
+.m-btn-2 { padding: 18px 20px 18px 24px; font-size: 13px; background: var(--color-3); color: var(--color-2); }
+.m-btn-2::before { background: var(--color-2); }
+
+.m-btn-3 { padding: 9px 14px; font-size: 11px; letter-spacing: 0.06em; text-transform: none; background: var(--color-3); color: var(--color-2); }
+.m-btn-3[data-8b-placeholder="social"] { padding: 10px; width: 40px; height: 40px; justify-content: center; border-radius: 50%; gap: 0; flex: 0 0 auto; }
+.m-btn-3[data-8b-placeholder="social"] svg { display: block; width: 18px; height: 18px; }
+.m-btn-3::before { right: auto; left: 50%; margin-left: -10px; background: var(--color-2); }
+@media (hover: hover) {
+  .m-btn:hover { color: var(--color-2); }
+  .m-btn-2:hover, .m-btn-3:hover { color: var(--color-4); }
+  .m-btn:hover::before, .m-btn-2:hover::before { transform: scale(16); }
+  .m-btn-3:hover::before { transform: scale(7); }
+}
+
+.m-link { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: background-size .45s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) { .m-link:hover { background-size: 100% 1px; } }
+
+.m-icon { position: relative; isolation: isolate; display: inline-grid; place-items: center; width: 46px; height: 46px; border: 1px solid currentColor; border-radius: 50%; color: inherit; transition: color .35s ease; }
+.m-icon svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.m-icon::before { content: ""; position: absolute; inset: -1px; z-index: -1; border-radius: 50%; background: var(--color-3); transform: scale(0); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) { .m-icon:hover { color: var(--color-2); } .m-icon:hover::before { transform: scale(1); } .m-icon:hover svg { transform: rotate(-45deg); } }
+
+.m-badge { display: inline-flex; align-items: center; padding: 7px 12px; border: 1px solid currentColor; border-radius: var(--radius-2); background: color-mix(in srgb, var(--color-2) 40%, transparent); font-family: var(--font-1); font-size: 10.5px; font-weight: 500; line-height: 1; letter-spacing: 0.1em; text-transform: uppercase; font-style: normal; }
+
+.m-badge-2 { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-1); font-size: 12.5px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; text-transform: uppercase; font-style: normal; }
+.m-badge-2::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--color-3); flex: none; }
+
+.m-badge-3 { display: inline-flex; align-items: center; padding: 9px 14px; border-radius: var(--radius-2); background: var(--color-3); color: var(--color-2); font-family: var(--font-1); font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: 0.02em; text-transform: none; font-style: normal; white-space: nowrap; }
+
+.m-card { position: relative; isolation: isolate; overflow: hidden; border-radius: var(--radius-1); background: var(--color-8); color: var(--color-4); min-height: 220px; }
+.m-card__img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.m-card::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(to top, color-mix(in srgb, var(--color-2) 82%, transparent), color-mix(in srgb, var(--color-2) 40%, transparent) 30%, transparent 56%), linear-gradient(to bottom, color-mix(in srgb, var(--color-2) 66%, transparent), transparent 34%); }
+.m-card__top { position: absolute; top: 14px; left: 14px; }
+.m-card__title { position: absolute; left: 16px; right: 76px; bottom: 18px; }
+.m-card__go { position: absolute; right: 14px; bottom: 14px; }
+
+.m-rule { display: block; height: 1px; background: currentColor; }
+
+.m-field { display: grid; gap: 8px; }
+.m-field__label { font-family: var(--font-1); font-size: 11px; font-weight: 500; line-height: 1.3; letter-spacing: 0.14em; text-transform: uppercase; font-style: normal; }
+.m-field__input { width: 100%; min-height: 50px; padding: 12px 16px; border: 1px solid var(--color-2); border-radius: var(--radius-3); background: var(--color-4); color: var(--color-2); font-size: 16px; line-height: 1.4; }
+.m-field__input:focus-visible { outline: 2px solid var(--color-2); outline-offset: 2px; }
+}
+</style>
+<style data-8b-part="layout">
+@layer layout {
+.wrap { width: 100%; padding-inline: var(--space-1); }
+}
+</style>
+<style data-8b-part="section:site-nav">
+@layer sections {
+#site-nav { position: fixed; z-index: 50; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 18px; padding: 14px var(--space-1); pointer-events: none; transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
+#site-nav.is-hidden { transform: translateY(-110%); }
+#site-nav > * { pointer-events: auto; }
+#site-nav .nv-panel { display: flex; align-items: center; gap: 30px; padding: 9px 12px 9px 18px; border-radius: var(--radius-3); background: var(--color-4); color: var(--color-2); }
+#site-nav .nv-logo { font-size: 19px; font-weight: 600; font-stretch: 100%; letter-spacing: -0.01em; text-decoration: none; line-height: 1; padding-block: 8px; }
+#site-nav .nv-links { display: flex; gap: 26px; font-size: 14px; }
+#site-nav .nv-line { flex: 1 1 auto; height: 1px; background: currentColor; min-width: 24px; pointer-events: none; color: var(--color-2); }
+#site-nav .nv-social { display: flex; gap: 4px; }
+#site-nav .nv-menu { display: none; }
+#site-nav .nv-overlay { position: fixed; inset: 0; z-index: 60; display: grid; align-content: space-between; gap: 32px; padding: 20px var(--space-1) 32px; background: var(--color-2); color: var(--color-4); overflow-y: auto; }
+#site-nav .nv-overlay[hidden] { display: none; }
+#site-nav .nv-overlay :focus-visible { outline-color: var(--color-3); }
+#site-nav .nv-overlay-top { display: flex; justify-content: space-between; align-items: center; }
+#site-nav .nv-overlay-links { display: grid; gap: 6px; }
+#site-nav .nv-overlay-links a { font-size: clamp(34px, 9vw, 56px); font-stretch: 125%; line-height: 1.15; }
+#site-nav .nv-overlay-social { display: flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 1060px) { #site-nav .nv-links { gap: 18px; } #site-nav .nv-panel { gap: 20px; } }
+@media (max-width: 900px) {
+  #site-nav { padding: 12px var(--space-1); gap: 10px; }
+  #site-nav .nv-links, #site-nav .nv-social { display: none; }
+  #site-nav .nv-menu { display: inline-flex; }
+  #site-nav .nv-panel { gap: 14px; padding: 6px 6px 6px 14px; }
+  #site-nav .nv-logo { font-size: 17px; }
+}
+}
+</style>
+<style data-8b-part="section:opening">
+@layer sections {
+#opening { position: relative; z-index: 0; overflow-x: clip; background: var(--color-1); }
+#opening .op-first { position: relative; display: flex; flex-direction: column; min-height: 100svh; padding: 88px var(--space-1) 14px; }
+#opening .op-light { position: absolute; z-index: -1; top: 6%; left: 4%; width: min(52vw, 760px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--color-3) 70%, transparent), color-mix(in srgb, var(--color-3) 22%, transparent) 62%, transparent); pointer-events: none; }
+#opening .op-checker { width: 104px; height: 26px; margin: 4px 0 14px; background: conic-gradient(var(--color-3) 25%, var(--color-6) 0 50%, var(--color-3) 0 75%, var(--color-6) 0) 0 0 / 26px 26px; }
+#opening .op-hero { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) clamp(80px, 9vw, 130px) minmax(240px, 300px); gap: 0 clamp(16px, 2.4vw, 32px); align-items: center; padding: clamp(18px, 3.4vh, 34px) 0; }
+#opening .op-title { max-width: 12.6em; }
+#opening .op-faces { display: inline-flex; vertical-align: -0.1em; margin-left: .2em; }
+#opening .op-face { position: relative; display: block; width: .8em; height: .8em; }
+#opening .op-face::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px dashed currentColor; }
+#opening .op-face + .op-face { margin-left: -.22em; }
+#opening .op-face img { position: relative; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+#opening .op-slash { width: 100%; height: clamp(150px, 26vh, 240px); fill: none; stroke: currentColor; stroke-width: 1; overflow: visible; }
+#opening .op-icons { display: flex; gap: 8px; margin-bottom: 16px; }
+#opening .op-icons svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.3; }
+#opening .op-lead { max-width: 30ch; margin-bottom: 22px; font-size: 15px; line-height: 1.45; }
+#opening .op-cards { position: relative; z-index: 2; flex: 1 1 auto; display: grid; grid-template-columns: 1fr 1fr 1.72fr; gap: 8px; min-height: 300px; margin-top: clamp(14px, 3vh, 30px); }
+#opening .op-cards .m-card { min-height: 0; }
+#opening .op-second { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 64px); min-height: 100svh; padding: 110px var(--space-1) 72px; background: var(--color-2); color: var(--color-4); }
+#opening .op-second :focus-visible { outline-color: var(--color-3); }
+#opening .op-label { margin-bottom: 26px; }
+#opening .op-call-title { max-width: 11.5em; margin-bottom: 22px; font-size: clamp(34px, 4.7vw, 68px); letter-spacing: -.03em; }
+#opening .op-details { display: grid; gap: 0; max-width: 520px; margin-bottom: 36px; border-top: 1px solid var(--color-7); }
+#opening .op-details > div { display: grid; grid-template-columns: 90px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--color-7); }
+#opening .op-details dt { color: var(--color-7); padding-top: 4px; }
+#opening .op-stage { position: relative; display: grid; place-items: center; }
+#opening .op-halo { position: absolute; width: 150%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, var(--color-3) 0%, color-mix(in srgb, var(--color-3) 70%, transparent) 62%, color-mix(in srgb, var(--color-3) 18%, transparent) 80%, transparent); pointer-events: none; }
+#opening .op-spot { position: relative; width: min(64vh, 40vw); aspect-ratio: 1; border-radius: 50%; overflow: hidden; }
+#opening .op-spot img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 900px) {
+  #opening .op-first { padding-top: 76px; min-height: 0; }
+  #opening .op-light { width: 110vw; left: -30vw; top: 2%; }
+  #opening .op-checker { width: 78px; height: 20px; background-size: 20px 20px; margin-bottom: 10px; }
+  #opening .op-hero { grid-template-columns: minmax(0, 1fr) 64px; gap: 18px 12px; padding: 20px 0 22px; }
+  #opening .op-title { grid-column: 1 / -1; font-size: clamp(34px, 10vw, 52px); }
+  #opening .op-slash { grid-column: 2; grid-row: 2; height: 120px; align-self: start; }
+  #opening .op-aside { grid-column: 1; grid-row: 2; }
+  #opening .op-cards { grid-template-columns: 1fr 1fr; grid-template-rows: 230px 250px; min-height: 0; flex: none; }
+  #opening .op-cards .m-card:last-child { grid-column: 1 / -1; }
+  #opening .op-cards .m-card__title { font-size: 17px; right: 16px; }
+  #opening .op-cards .m-card:last-child .m-card__title { right: 76px; }
+  #opening .op-second { grid-template-columns: 1fr; align-content: center; padding: 96px var(--space-1) 64px; }
+  #opening .op-stage { grid-row: 1; margin-bottom: 8px; }
+  #opening .op-spot { width: min(78vw, 46vh); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-light { animation: op-sweep 9s ease-in-out infinite alternate; }
+  #opening .op-first[data-paused] .op-light { animation-play-state: paused; }
+  #opening .op-title { animation: op-lift .95s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-aside { animation: op-fade .8s .2s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-first > .m-rule { transform-origin: 0 50%; animation: op-draw .9s .05s cubic-bezier(.6, 0, .2, 1) backwards; }
+  #opening .op-slash { animation: op-slash .7s .35s cubic-bezier(.6, 0, .2, 1) backwards; }
+  #opening .op-checker { animation: op-wipe .55s .1s ease-in-out backwards; }
+  #opening .op-cards > .m-card { animation: op-rise .9s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-cards > .m-card:nth-child(2) { animation-delay: .08s; }
+  #opening .op-cards > .m-card:nth-child(3) { animation-delay: .16s; }
+}
+@keyframes op-sweep { from { transform: translate(-12%, 4%); } to { transform: translate(78%, -6%); } }
+@keyframes op-lift { from { transform: translateY(26px); } }
+@keyframes op-fade { from { transform: translateY(18px); opacity: 0; } }
+@keyframes op-draw { from { transform: scaleX(0); } }
+@keyframes op-slash { from { clip-path: inset(0 100% 0 0); } }
+@keyframes op-wipe { from { clip-path: inset(0 100% 0 0); } }
+@keyframes op-rise { from { transform: translateY(56px); } }
+}
+</style>
+<style data-8b-part="section:board">
+@layer sections {
+#board { padding: var(--space-2) var(--space-1); overflow-x: clip; }
+#board .bd-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 24px 48px; align-items: end; padding-bottom: 28px; margin-bottom: 8px; }
+#board .bd-head p { color: var(--color-5); }
+#board .bd-head .m-link { display: inline-block; margin-top: 14px; font-weight: 500; }
+#board .bd-index { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; }
+#board .bd-item { position: relative; padding: 22px .8em 22px 0; border-top: 1px solid var(--color-2); }
+#board .bd-name { font-size: clamp(30px, 4.3vw, 62px); letter-spacing: -.03em; }
+#board .bd-meta { margin-top: 10px; color: var(--color-5); }
+#board .bd-frame { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-content: start; }
+#board .bd-photo { position: relative; overflow: hidden; border-radius: var(--radius-1); background: var(--color-8); aspect-ratio: 4 / 5; color: var(--color-4); }
+#board .bd-photo img { width: 100%; height: 100%; object-fit: cover; }
+#board .bd-photo figcaption { position: absolute; left: 14px; bottom: 12px; right: 14px; padding: 6px 10px; width: max-content; max-width: calc(100% - 28px); border-radius: var(--radius-2); background: color-mix(in srgb, var(--color-2) 72%, transparent); }
+@media (max-width: 900px) {
+  #board .bd-head { grid-template-columns: 1fr; }
+  #board .bd-index { grid-template-columns: 1fr; gap: 28px; }
+}
+}
+</style>
+<style data-8b-part="scene-style:board">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  #board[data-staged] .bd-frame { position: sticky; top: 11vh; display: block; height: 78vh; }
+  #board[data-staged] .bd-photo { position: absolute; inset: 0; aspect-ratio: auto; }
+  #board[data-staged] .bd-item { min-height: 34vh; display: flex; flex-direction: column; justify-content: center; }
+  #board[data-staged] .bd-names { padding-bottom: 22vh; }
+  #board[data-staged] .bd-name { color: var(--color-5); transition: color .4s ease; }
+  #board[data-staged] .bd-item::before { content: ""; position: absolute; left: 0; top: 50%; width: .5em; height: .5em; margin-top: -.25em; font-size: clamp(32px, 4.6vw, 66px); border-radius: 50%; background: var(--color-3); transform: scale(0); transition: transform .5s cubic-bezier(.3, 1.6, .5, 1); }
+  #board[data-staged] .bd-item.is-on .bd-name { color: var(--color-2); }
+  #board[data-staged] .bd-item.is-on::before { transform: scale(1); }
+  @media (max-width: 900px) {
+    #board[data-staged] .bd-frame { order: -1; top: 66px; height: 48svh; z-index: 2; }
+    #board[data-staged] .bd-item { min-height: 30svh; }
+    #board[data-staged] .bd-names { padding-bottom: 8svh; }
+  }
+}
+}
+</style>
+<style data-8b-part="section:spotted">
+@layer sections {
+#spotted { padding: 0 var(--space-1) var(--space-2); }
+#spotted .sp-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 24px 48px; align-items: end; padding: 40px 0 36px; }
+#spotted .sp-head p { color: var(--color-5); }
+#spotted .sp-row { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1.1fr) minmax(0, 1fr) clamp(150px, 17vw, 230px); gap: 24px; align-items: start; padding: 26px 0; }
+#spotted .sp-row > .m-rule { position: absolute; left: 0; right: 0; top: 0; }
+#spotted .sp-mark { width: 22px; height: 22px; margin-top: 10px; border-radius: 50%; background: var(--color-3); }
+#spotted .sp-place { font-size: clamp(26px, 2.9vw, 42px); }
+#spotted .sp-where { margin-top: 10px; color: var(--color-5); }
+#spotted .sp-story { max-width: 40ch; padding-top: 6px; }
+#spotted .sp-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-1); background: var(--color-8); }
+@media (max-width: 900px) {
+  #spotted .sp-head { grid-template-columns: 1fr; }
+  #spotted .sp-row { grid-template-columns: 28px minmax(0, 1fr) 96px; gap: 12px 16px; }
+  #spotted .sp-mark { width: 16px; height: 16px; margin-top: 8px; }
+  #spotted .sp-story { grid-column: 2 / -1; grid-row: 2; }
+  #spotted .sp-img { grid-column: 3; grid-row: 1; }
+}
+}
+</style>
+<style data-8b-part="section:method">
+@layer sections {
+#method { padding: var(--space-2) var(--space-1); background: var(--color-4); }
+#method .md-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 24px 48px; align-items: end; margin-bottom: 40px; }
+#method .md-head p { color: var(--color-5); }
+#method .md-track { position: relative; }
+#method .md-rail { position: absolute; inset: 0; pointer-events: none; }
+#method .md-line { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--color-2); stroke-width: 1; overflow: visible; }
+#method .md-spot { position: absolute; left: 62%; top: 100%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: var(--color-3); box-shadow: var(--shadow-1); }
+#method .md-steps { position: relative; display: grid; grid-template-rows: repeat(4, minmax(220px, 30vh)); }
+#method .md-step { --f: .125; align-self: center; max-width: min(36%, 420px); margin-left: calc(6% + 56% * var(--f) + 44px); }
+#method .md-step:nth-child(2) { --f: .375; }
+#method .md-step:nth-child(3) { --f: .625; }
+#method .md-step:nth-child(4) { --f: .875; }
+#method .md-num { display: block; margin-bottom: 12px; color: var(--color-5); }
+#method .md-step h3 { margin-bottom: 10px; }
+@media (max-width: 900px) {
+  #method .md-head { grid-template-columns: 1fr; }
+  #method .md-rail { right: auto; width: 28px; }
+  #method .md-steps { grid-template-rows: none; gap: 56px; padding: 12px 0 24px; }
+  #method .md-step { max-width: none; margin-left: 48px; }
+}
+}
+</style>
+<style data-8b-part="section:develop">
+@layer sections {
+#develop { position: relative; background: var(--color-2); color: var(--color-4); }
+#develop :focus-visible { outline-color: var(--color-3); }
+#develop .dv-stage { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(28px, 5vw, 80px); align-items: center; padding: var(--space-2) var(--space-1); }
+#develop .dv-copy p { max-width: 38ch; color: var(--color-7); margin-top: 18px; }
+#develop .dv-note { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--color-7); max-width: 40ch; }
+#develop .dv-note strong { display: block; margin-bottom: 8px; color: var(--color-3); font-weight: 500; }
+#develop .dv-sheet { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 1.4vw, 18px); width: min(46vw, 76vh); padding: clamp(14px, 1.8vw, 24px); border-radius: 4px; background: var(--color-4); color: var(--color-2); }
+#develop .dv-frame { position: relative; }
+#develop .dv-frame img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--color-8); }
+#develop .dv-frame figcaption { margin-top: 6px; font-size: 10px; }
+#develop .dv-mark { position: absolute; top: -8%; left: -8%; width: 116%; height: auto; aspect-ratio: 1; max-width: none; overflow: visible; fill: none; stroke: var(--color-3); stroke-width: 4; stroke-linecap: round; pointer-events: none; }
+#develop .dv-mark rect { stroke-dasharray: 1; stroke-dashoffset: 0; }
+@media (max-width: 900px) {
+  #develop .dv-stage { grid-template-columns: 1fr; gap: 28px; }
+  #develop .dv-sheet { width: min(100%, 64svh); justify-self: center; gap: 8px; padding: 10px; }
+  #develop .dv-frame figcaption { font-size: 9px; letter-spacing: .03em; }
+}
+}
+</style>
+<style data-8b-part="scene-style:develop">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  #develop[data-staged] .dv-pin { height: 290svh; }
+  #develop[data-staged] .dv-stage { position: sticky; top: 0; min-height: 100svh; padding-block: 72px 32px; }
+  #develop[data-staged] .dv-frame:nth-child(7) { z-index: 2; }
+  @media (max-width: 900px) {
+    #develop[data-staged] .dv-stage { align-content: center; gap: 18px; padding-block: 68px 20px; }
+    #develop[data-staged] .dv-copy p.dv-more { display: none; }
+  #develop[data-staged] .dv-copy .dv-note { margin-top: 10px; padding-top: 12px; }
+    #develop[data-staged] .dv-note { margin-top: 0; padding-top: 12px; }
+    #develop[data-staged] .dv-sheet { width: min(100%, 50svh); }
+  }
+}
+}
+</style>
+<style data-8b-part="section:shows">
+@layer sections {
+#shows { padding: var(--space-2) 0; }
+#shows .sh-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 24px 48px; align-items: end; padding: 0 var(--space-1) 36px; }
+#shows .sh-head p { color: var(--color-5); }
+#shows .sh-view { padding: 0 var(--space-1); }
+#shows .sh-track { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+#shows .sh-track .m-card { grid-column: span 2; height: clamp(380px, 62vh, 560px); }
+#shows .sh-track .m-card:nth-child(4), #shows .sh-track .m-card:nth-child(5) { grid-column: span 3; }
+@media (max-width: 900px) {
+  #shows .sh-head { grid-template-columns: 1fr; }
+  #shows .sh-track { grid-template-columns: 1fr; }
+  #shows .sh-track .m-card, #shows .sh-track .m-card:nth-child(4), #shows .sh-track .m-card:nth-child(5) { grid-column: auto; height: 420px; }
+}
+}
+</style>
+<style data-8b-part="scene-style:shows">
+@layer scenes {
+@media (prefers-reduced-motion: no-preference) {
+  #shows[data-staged] .sh-pin { height: calc(100svh + var(--sh-dist, 0px)); }
+  #shows[data-staged] .sh-view { position: sticky; top: 0; display: flex; align-items: center; height: 100svh; overflow: hidden; }
+  #shows[data-staged] .sh-track { display: flex; gap: 8px; width: max-content; }
+  #shows[data-staged] .sh-track .m-card { flex: none; width: clamp(280px, 26vw, 380px); height: min(72svh, 600px); }
+  #shows[data-staged] .sh-track .m-card:nth-child(3), #shows[data-staged] .sh-track .m-card:nth-child(5) { width: clamp(440px, 46vw, 680px); }
+  @media (max-width: 900px) {
+    #shows[data-staged] .sh-track .m-card { width: 74vw; height: 64svh; }
+    #shows[data-staged] .sh-track .m-card:nth-child(3), #shows[data-staged] .sh-track .m-card:nth-child(5) { width: 88vw; }
+  }
+}
+}
+</style>
+<style data-8b-part="section:promise">
+@layer sections {
+#promise { padding: var(--space-2) var(--space-1); background: var(--color-3); color: var(--color-2); }
+#promise .pr-title { font-size: clamp(40px, 7.8vw, 118px); line-height: .98; letter-spacing: -.035em; margin-bottom: 28px; }
+#promise .pr-lead { max-width: 46ch; margin-bottom: 56px; font-size: 18px; }
+#promise .pr-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; padding-bottom: 12px; }
+#promise .pr-rows > li { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 20px 0; }
+#promise .pr-rows > li > .m-rule { position: absolute; left: 0; right: 0; top: 0; }
+#promise .pr-old { position: relative; justify-self: start; color: var(--color-5); text-decoration: none; }
+#promise .pr-old .m-rule { position: absolute; left: -4px; right: -4px; top: 52%; height: 2px; color: var(--color-2); }
+@media (max-width: 900px) {
+  #promise .pr-cols { display: none; }
+  #promise .pr-rows > li { grid-template-columns: 1fr; gap: 8px; }
+}
+}
+</style>
+<style data-8b-part="section:network">
+@layer sections {
+#network { padding: var(--space-2) 0; background: var(--color-2); color: var(--color-4); overflow-x: clip; }
+#network :focus-visible { outline-color: var(--color-3); }
+#network .nw-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 24px 48px; align-items: end; padding: 0 var(--space-1) 40px; }
+#network .nw-head p { color: var(--color-7); }
+#network .nw-icon { width: 34px; height: 34px; margin-bottom: 20px; fill: none; stroke: currentColor; stroke-width: 1.3; }
+#network .nw-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px var(--space-1); border-top: 1px solid var(--color-7); }
+#network .nw-row:last-child { border-bottom: 1px solid var(--color-7); }
+#network .nw-city { font-size: clamp(44px, 8.6vw, 132px); line-height: .96; letter-spacing: -.035em; font-weight: 500; white-space: nowrap; }
+@media (max-width: 900px) {
+  #network .nw-head { grid-template-columns: 1fr; }
+  #network .nw-row { flex-direction: column; align-items: flex-start; gap: 10px; padding-block: 18px; }
+  #network .nw-city { font-size: clamp(40px, 13vw, 64px); }
+}
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+#faq { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 48px; padding: var(--space-2) var(--space-1); }
+#faq .fq-head { align-self: start; position: sticky; top: 110px; }
+#faq .fq-head p { margin-top: 18px; max-width: 36ch; color: var(--color-5); }
+#faq .fq-item { border-top: 1px solid var(--color-2); }
+#faq .fq-item:last-child { border-bottom: 1px solid var(--color-2); }
+#faq summary { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 22px 0; cursor: pointer; list-style: none; }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary::after { content: ""; flex: none; width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(var(--color-2), var(--color-2)) center / 12px 1.5px no-repeat, linear-gradient(var(--color-2), var(--color-2)) center / 1.5px 12px no-repeat, var(--color-3); transition: transform .4s cubic-bezier(.2, .7, .2, 1); }
+#faq details[open] summary::after { transform: rotate(45deg); }
+#faq .fq-answer { padding: 0 0 24px; max-width: 54ch; color: var(--color-5); }
+@media (max-width: 900px) {
+  #faq { grid-template-columns: 1fr; gap: 28px; }
+  #faq .fq-head { position: static; }
+}
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+#contact { padding: var(--space-2) var(--space-1); }
+#contact .ct-flag { display: grid; grid-template-columns: repeat(15, 1fr); margin-bottom: 44px; }
+#contact .ct-cell { aspect-ratio: 1; background: var(--color-3); }
+#contact .ct-cell:nth-child(even) { background: var(--color-6); }
+#contact .ct-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 48px; }
+#contact .ct-intro p { max-width: 38ch; margin-top: 18px; color: var(--color-5); }
+#contact .ct-details { display: grid; gap: 0; margin-top: 36px; border-top: 1px solid var(--color-2); }
+#contact .ct-details > div { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--color-2); }
+#contact .ct-details dt { color: var(--color-5); padding-top: 3px; }
+#contact .ct-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: clamp(20px, 3vw, 36px); border-radius: var(--radius-1); background: var(--color-4); }
+#contact .ct-form .m-field:nth-child(1), #contact .ct-form .m-field:nth-child(7) { grid-column: 1 / -1; }
+#contact .ct-form textarea.m-field__input { min-height: 112px; resize: vertical; }
+#contact .ct-check { grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.45; }
+#contact .ct-check input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--color-2); flex: none; }
+#contact .ct-send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+#contact .ct-status { color: var(--color-5); }
+@media (max-width: 900px) {
+  #contact .ct-flag { margin-bottom: 32px; }
+  #contact .ct-grid { grid-template-columns: 1fr; gap: 32px; }
+  #contact .ct-form { grid-template-columns: 1fr; }
+  #contact .ct-details > div { grid-template-columns: 84px 1fr; }
+}
+@media (max-width: 389px) {
+  #contact .ct-grid { grid-template-columns: minmax(0, 1fr); }
+  #contact .ct-details > div { grid-template-columns: 84px minmax(0, 1fr); }
+  #contact .ct-details dd { min-width: 0; overflow-wrap: anywhere; }
+}
+}
+</style>
+<style data-8b-part="section:site-footer">
+@layer sections {
+#site-footer { padding: 64px var(--space-1) 28px; background: var(--color-2); color: var(--color-4); overflow-x: clip; }
+#site-footer :focus-visible { outline-color: var(--color-3); }
+#site-footer .ft-cols { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 44px; }
+#site-footer .ft-cols h2 { margin-bottom: 14px; color: var(--color-7); }
+#site-footer .ft-links { display: grid; gap: 8px; justify-items: start; }
+#site-footer .ft-social { display: flex; flex-wrap: wrap; gap: 6px; }
+#site-footer .ft-lead { max-width: 30ch; color: var(--color-7); }
+#site-footer .ft-mark { display: block; font-size: min(17vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * .75))); font-weight: 600; font-stretch: 125%; line-height: .9; letter-spacing: -0.02em; white-space: nowrap; margin-top: 20px; }
+#site-footer .ft-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 16px; color: var(--color-7); font-size: 13px; }
+@media (max-width: 900px) {
+  #site-footer .ft-cols { grid-template-columns: 1fr 1fr; }
+  #site-footer .ft-cols > :first-child { grid-column: 1 / -1; }
+}
+}
+</style>
+<style data-8b-part="rework-first-screen">
+@media (max-width: 900px) {
+  #opening .op-copy { display: flex; flex-direction: column; align-items: flex-start; }
+  #opening .op-details { order: 1; align-self: stretch; margin: 32px 0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-copy > * { animation: op-fade .8s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-copy > :nth-child(2) { animation-delay: .08s; }
+  #opening .op-copy > :nth-child(3) { animation-delay: .16s; }
+  #opening .op-copy > :nth-child(4) { animation-delay: .24s; }
+  #opening .op-spot { animation: rw-open 1s .1s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #opening .op-halo { animation: rw-halo 1.2s cubic-bezier(.2, .7, .2, 1) backwards, rw-breathe 6s 1.2s ease-in-out infinite alternate; }
+}
+@keyframes rw-open { from { scale: .55; opacity: 0; } }
+@keyframes rw-halo { from { scale: .3; opacity: 0; } }
+@keyframes rw-breathe { to { scale: 1.08; } }</style>
+
+<style data-8b-part="type-mobile">
+/* Balance display line breaks so a serif headline does not leave one-word last lines. */
+.m-text-2, .m-text-3, #opening .op-call-title, #promise .pr-title { text-wrap: balance; }
+
+/* Phones: the template's display floor was tuned for a wide grotesque; the serif needs a little more size to still read as a headline. */
+@media (max-width: 900px) {
+  #opening .op-call-title { font-size: clamp(40px, 11.4vw, 54px); }
+  .m-text-3 { font-size: clamp(32px, 8.6vw, 44px); }
+  #board .bd-name { font-size: clamp(34px, 9.2vw, 46px); }
+  #spotted .sp-place { font-size: clamp(28px, 7.6vw, 38px); }
+  #method .md-step h3 { font-size: clamp(26px, 6.8vw, 32px); }
+  #promise .pr-title { font-size: clamp(42px, 11.6vw, 58px); }
+  #network .nw-city { font-size: clamp(44px, 13vw, 64px); }
+}
+</style>
+</head>
+<body>
+<!-- navigation: fixed white panel with the wordmark, six links, a hairline and three yellow social pills; hides on scroll down; phone menu overlay on black -->
+<header class="site-nav" id="site-nav" data-8b-section="navigation">
+  <nav class="nv-panel" aria-label="Main">
+    <a class="nv-logo" href="#opening">TRIP CRAFTER</a>
+    <ul class="nv-links">
+      <li><a class="m-link" href="#opening">Home</a></li>
+      <li><a class="m-link" href="#board">Destinations</a></li>
+      <li><a class="m-link" href="#spotted">Experiences</a></li>
+      <li><a class="m-link" href="#develop">About</a></li>
+      <li><a class="m-link" href="#shows">Gallery</a></li>
+      <li><a class="m-link" href="#contact">Contact</a></li>
+    </ul>
+    <button class="m-btn-3 nv-menu" type="button" aria-expanded="false" aria-controls="nv-overlay">Menu</button>
+  </nav>
+  <span class="nv-line" aria-hidden="true"></span>
+  <ul class="nv-social">
+    <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.facebook.com/profile.php?id=61550715645878" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a></li>
+    <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.instagram.com/trip_crafter_/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+  </ul>
+  <div class="nv-overlay" id="nv-overlay" data-lenis-prevent hidden>
+    <div class="nv-overlay-top">
+      <span class="nv-logo">TRIP CRAFTER</span>
+      <button class="m-btn-3 nv-close" type="button">Close</button>
+    </div>
+    <ul class="nv-overlay-links">
+      <li><a class="m-link" href="#opening">Home</a></li>
+      <li><a class="m-link" href="#board">Destinations</a></li>
+      <li><a class="m-link" href="#spotted">Experiences</a></li>
+      <li><a class="m-link" href="#develop">About</a></li>
+      <li><a class="m-link" href="#shows">Gallery</a></li>
+      <li><a class="m-link" href="#contact">Contact</a></li>
+    </ul>
+    <ul class="nv-overlay-social">
+      <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.facebook.com/profile.php?id=61550715645878" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a></li>
+      <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.instagram.com/trip_crafter_/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- opening: hero on black: label, headline, location, profession and experience, a yellow button, and a round photograph on a yellow glow -->
+<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+  <div class="op-second" id="open-call">
+    <div class="op-copy">
+      <p class="m-badge-2 op-label">Professional tour operator · Rwanda &amp; East Africa</p>
+      <h1 class="m-text-3 op-call-title" id="opening-title">Discover Rwanda. Experience East Africa.</h1>
+      <p class="m-text op-lead">Every destination has a story. Explore the landscapes, wildlife, cultures and hidden treasures of Rwanda and East Africa with Trip Crafter as your tour operator.</p>
+      <dl class="op-details">
+        <div><dt class="m-text-4">Location</dt><dd class="m-text">Rwanda &amp; East Africa</dd></div>
+        <div><dt class="m-text-4">Profession</dt><dd class="m-text">Professional tour operator</dd></div>
+        <div><dt class="m-text-4">Experience</dt><dd class="m-text">Memorable travel experiences</dd></div>
+      </dl>
+      <a class="m-btn-2" href="#contact"><span class="m-btn-2__label">Plan your journey</span><svg class="m-btn-2__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 5v7H5"/></svg></a>
+    </div>
+    <div class="op-stage">
+      <div class="op-halo" aria-hidden="true"></div>
+      <figure class="op-spot"><img style="background:#dcd8ce" src="Pictures/Byosedaniel.jpeg" width="1600" height="1600" alt="Portrait of Trip Crafter, tour operator in Rwanda"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- board: destination index: six places with region and character, beside a sticky frame of six photographs (animation: scene:board) -->
+<section id="board" data-8b-section="board" aria-labelledby="board-title">
+  <div class="bd-head">
+    <h2 class="m-text-3" id="board-title" data-8b-motion="rise">Where Every Journey Becomes a Story</h2>
+    <div>
+      <p class="m-text">Six places that shape most first journeys: the capital's hills, the gorilla forests, the savanna, the rainforest and the lake.</p>
+      <a class="m-link" href="#contact">Plan a journey</a>
+    </div>
+  </div>
+  <div class="bd-index">
+    <ol class="bd-names">
+      <li class="bd-item"><h3 class="m-text-3 bd-name">Kigali</h3><p class="m-text-4 bd-meta">Central Rwanda · Culture, history, city</p></li>
+      <li class="bd-item"><h3 class="m-text-3 bd-name">Volcanoes National Park</h3><p class="m-text-4 bd-meta">North · Mountains and gorillas</p></li>
+      <li class="bd-item"><h3 class="m-text-3 bd-name">Akagera National Park</h3><p class="m-text-4 bd-meta">East · Wildlife and safari</p></li>
+      <li class="bd-item"><h3 class="m-text-3 bd-name">Nyungwe National Park</h3><p class="m-text-4 bd-meta">South-west · Rainforest and canopy</p></li>
+      <li class="bd-item"><h3 class="m-text-3 bd-name">Lake Kivu</h3><p class="m-text-4 bd-meta">West · Water, boats, slow days</p></li>
+      <li class="bd-item"><h3 class="m-text-3 bd-name">Musanze</h3><p class="m-text-4 bd-meta">North · Mountains and adventure</p></li>
+    </ol>
+    <div class="bd-frame">
+      <figure class="bd-photo"><img style="background:#5b6b58" src="Pictures/KigaliConventionCenter.jpeg" width="1600" height="1200" alt="Kigali Convention Centre in Kigali" loading="lazy"><figcaption class="m-text-4">Kigali</figcaption></figure>
+      <figure class="bd-photo"><img style="background:#4a5a48" src="Pictures/Gorillas.jpeg" width="1600" height="1067" alt="A gorilla in the forest at Volcanoes National Park" loading="lazy"><figcaption class="m-text-4">Volcanoes</figcaption></figure>
+      <figure class="bd-photo"><img style="background:#7a6a44" src="Pictures/Buffalo.jpeg" width="1600" height="1200" alt="A buffalo in Akagera National Park" loading="lazy"><figcaption class="m-text-4">Akagera</figcaption></figure>
+      <figure class="bd-photo"><img style="background:#2f4335" src="Pictures/Houseintourism.jpeg" width="1600" height="1200" alt="A house surrounded by green landscape in Rwanda" loading="lazy"><figcaption class="m-text-4">Nyungwe</figcaption></figure>
+      <figure class="bd-photo"><img style="background:#4a5f6b" src="Pictures/LakeKivu.jpeg" width="1600" height="1067" alt="A view over Lake Kivu" loading="lazy"><figcaption class="m-text-4">Lake Kivu</figcaption></figure>
+      <figure class="bd-photo"><img style="background:#586b4a" src="Pictures/coffee.jpeg" width="1600" height="1067" alt="Coffee growing in the green hills of Rwanda" loading="lazy"><figcaption class="m-text-4">Musanze</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- spotted: six travel experiences, each with a yellow spot, place, location line, a short description and a photograph -->
+<section id="spotted" data-8b-section="spotted" aria-labelledby="spotted-title">
+  <div class="sp-head">
+    <h2 class="m-text-3" id="spotted-title" data-8b-motion="rise">Experiences Worth Discovering</h2>
+    <p class="m-text">Wildlife, gorillas, culture, forest, water and city. Mix them, shorten them, or ask for something that is not on this list at all.</p>
+  </div>
+  <ul class="sp-list">
+    <li class="sp-row">
+      <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+      <span class="sp-mark" aria-hidden="true" data-8b-motion="spot"></span>
+      <div><h3 class="m-text-3 sp-place">Wildlife &amp; Safari Adventures</h3><p class="m-text-4 sp-where">Akagera · game drives at first light</p></div>
+      <p class="m-text sp-story">Elephants at the waterhole, zebra on the plain, and the patience that good wildlife watching quietly asks for.</p>
+      <img style="background:#6b6047" class="sp-img" src="Pictures/Buffalo.jpeg" width="1600" height="1067" alt="A buffalo in the savanna at Akagera National Park" loading="lazy" data-8b-motion="develop">
+    </li>
+    <li class="sp-row">
+      <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+      <span class="sp-mark" aria-hidden="true" data-8b-motion="spot"></span>
+      <div><h3 class="m-text-3 sp-place">Mountain Gorilla Experiences</h3><p class="m-text-4 sp-where">Volcanoes · a guided trek into the forest</p></div>
+      <p class="m-text sp-story">A quiet hour with a gorilla family at a respectful distance, at their pace, with a guide who knows the trail.</p>
+      <img style="background:#2f4335" class="sp-img" src="Pictures/Gorillas.jpeg" width="1600" height="2400" alt="A gorilla resting in the forest at Volcanoes National Park" loading="lazy" data-8b-motion="develop">
+    </li>
+    <li class="sp-row">
+      <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+      <span class="sp-mark" aria-hidden="true" data-8b-motion="spot"></span>
+      <div><h3 class="m-text-3 sp-place">Cultural &amp; Heritage Tours</h3><p class="m-text-4 sp-where">Kigali &amp; beyond · markets, music, makers</p></div>
+      <p class="m-text sp-story">Workshops, drumming, coffee and the stories behind them, with time to talk to the people who make the work.</p>
+      <img style="background:#6b3a2f" class="sp-img" src="Pictures/Nyanzaroyalpalace.jpeg" width="1600" height="1067" alt="The royal palace in Nyanza, a cultural heritage site in Rwanda" loading="lazy" data-8b-motion="develop">
+    </li>
+    <li class="sp-row">
+      <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+      <span class="sp-mark" aria-hidden="true" data-8b-motion="spot"></span>
+      <div><h3 class="m-text-3 sp-place">Nature &amp; Hiking Adventures</h3><p class="m-text-4 sp-where">Nyungwe &amp; the hills · trails and canopy</p></div>
+      <p class="m-text sp-story">Forest trails, ridge lines and a canopy walk, matched to how far you actually want to walk that day.</p>
+      <img style="background:#4a5f43" class="sp-img" src="Pictures/Houseintourism.jpeg" width="1600" height="1064" alt="A house in a green landscape in Rwanda" loading="lazy" data-8b-motion="develop">
+    </li>
+    <li class="sp-row">
+      <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+      <span class="sp-mark" aria-hidden="true" data-8b-motion="spot"></span>
+      <div><h3 class="m-text-3 sp-place">Lake &amp; Relaxation</h3><p class="m-text-4 sp-where">Lake Kivu · boats, towns, slow afternoons</p></div>
+      <p class="m-text sp-story">Boat rides, lakeside towns and somewhere good to sit with a book afterwards. Nothing has to be rushed.</p>
+      <img style="background:#4a5f6b" class="sp-img" src="Pictures/LakeKivuFishing.jpeg" width="1600" height="1067" alt="Fishing boats on Lake Kivu" loading="lazy" data-8b-motion="develop">
+    </li>
+    <li class="sp-row">
+      <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+      <span class="sp-mark" aria-hidden="true" data-8b-motion="spot"></span>
+      <div><h3 class="m-text-3 sp-place">City &amp; Historical Tours</h3><p class="m-text-4 sp-where">Kigali · neighbourhoods and memorials</p></div>
+      <p class="m-text sp-story">Art, coffee, markets and the country&#8217;s history, including the memorial sites, handled with care and context.</p>
+      <img style="background:#5b6b58" class="sp-img" src="Pictures/Kigaliwalking.jpeg" width="1600" height="1067" alt="Walking through the streets of Kigali" loading="lazy" data-8b-motion="develop">
+    </li>
+  </ul>
+</section>
+
+<!-- method: four steps along a diagonal line with a travelling yellow spot, on a white ground (animation: scene:method) -->
+<section id="method" data-8b-section="method" aria-labelledby="method-title">
+  <div class="md-head">
+    <h2 class="m-text-3" id="method-title" data-8b-motion="rise">From Your First Message to an Unforgettable Journey</h2>
+    <p class="m-text">Four steps, no fixed packages, and a clear plan before you commit to anything.</p>
+  </div>
+  <div class="md-track">
+    <div class="md-rail" aria-hidden="true">
+      <svg class="md-line" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="6" y1="0" x2="62" y2="100" vector-effect="non-scaling-stroke"/></svg>
+      <span class="md-spot"></span>
+    </div>
+    <ol class="md-steps">
+      <li class="md-step"><span class="m-text-4 md-num">Step 01</span><h3 class="m-text-3">Get in touch</h3><p class="m-text">Tell us about your travel interests, preferred destinations and travel dates.</p></li>
+      <li class="md-step"><span class="m-text-4 md-num">Step 02</span><h3 class="m-text-3">Plan your adventure</h3><p class="m-text">Discuss the experiences you want and shape an itinerary that fits your days and your pace.</p></li>
+      <li class="md-step"><span class="m-text-4 md-num">Step 03</span><h3 class="m-text-3">Discover Rwanda</h3><p class="m-text">Travel the destinations, meet the people and hear the stories behind the places you visit.</p></li>
+      <li class="md-step"><span class="m-text-4 md-num">Step 04</span><h3 class="m-text-3">Create memories</h3><p class="m-text">Go home with meaningful experiences, photographs and stories worth repeating.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- develop: Meet Your Guide on black, with a nine-frame contact sheet dealt from a pile, a yellow square drawn round frame 07 and its note (animation: scene:develop) -->
+<section id="develop" data-8b-section="develop" aria-labelledby="develop-title">
+  <div class="dv-pin">
+    <div class="dv-stage">
+      <div class="dv-copy">
+        <h2 class="m-text-3" id="develop-title" data-8b-motion="rise">Meet Your Tour Operator</h2>
+        <p class="m-text">Welcome to Trip Crafter, a professional tour operator passionate about showcasing the beauty, culture and extraordinary experiences of Rwanda and East Africa.</p>
+        <p class="m-text dv-more">My goal is to help travellers explore meaningful destinations, connect with local communities, discover fascinating stories and create unforgettable memories.</p>
+        <p class="m-text dv-more">I plan each journey around the person travelling: your pace, your interests, and the things you would rather skip. You travel with someone who lives here, and who knows when to leave the itinerary behind for something better.</p>
+        <p class="m-text dv-note"><strong class="m-text-4">Frame 07</strong>One quiet hour with a gorilla family in Volcanoes National Park, at a respectful distance and at their pace.</p>
+        <p class="m-text" style="margin-top:14px">Based in Kigali. Guiding since <span data-8b-placeholder="year">2022</span>. Languages: <span data-8b-placeholder="languages">Kinyarwanda, English, French &amp; Kiswahili</span>.</p>
+      </div>
+      <div class="dv-sheet">
+        <figure class="dv-frame"><img style="background:#4a4030" src="Pictures/CarUsedinTourism.jpeg" width="1600" height="2400" alt="A vehicle used for tourism on the road in Rwanda" loading="lazy"><figcaption class="m-text-4">01 · Akagera</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#6b6047" src="Pictures/Buffalo.jpeg" width="1600" height="2400" alt="A buffalo in Akagera National Park" loading="lazy"><figcaption class="m-text-4">02 · Akagera</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#5b4a3a" src="Pictures/Kigaliwalking.jpeg" width="1600" height="2400" alt="Walking through Kigali" loading="lazy"><figcaption class="m-text-4">03 · Kigali</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#2f4335" src="Pictures/Houseintourism.jpeg" width="1600" height="2400" alt="A house in a lush green setting in Rwanda" loading="lazy"><figcaption class="m-text-4">04 · Nyungwe</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#3f5b52" src="Pictures/LakeKivu.jpeg" width="1600" height="2400" alt="A view of Lake Kivu" loading="lazy"><figcaption class="m-text-4">05 · Kivu</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#4a5f6b" src="Pictures/LakeKivuFishing.jpeg" width="1600" height="2400" alt="Fishing boats on Lake Kivu" loading="lazy"><figcaption class="m-text-4">06 · Kivu</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#3a4a35" src="Pictures/Gorillas.jpeg" width="1600" height="2400" alt="A gorilla in Volcanoes National Park" loading="lazy"><figcaption class="m-text-4">07 · Volcanoes</figcaption><svg class="dv-mark" viewBox="0 0 108 108" aria-hidden="true"><rect x="4" y="4" width="100" height="100" rx="5" pathLength="1"/></svg></figure>
+        <figure class="dv-frame"><img style="background:#6b5540" src="Pictures/coffee.jpeg" width="1600" height="2400" alt="Coffee growing in the hills near Musanze" loading="lazy"><figcaption class="m-text-4">08 · Musanze</figcaption></figure>
+        <figure class="dv-frame"><img style="background:#586b4a" src="Pictures/KigaliConventionCenter.jpeg" width="1600" height="1125" alt="Kigali Convention Centre, a landmark in Rwanda" loading="lazy"><figcaption class="m-text-4">09 · Rwanda</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- shows: horizontal track of five travel photographs (animation: scene:shows) -->
+<section id="shows" data-8b-section="shows" aria-labelledby="shows-title">
+  <div class="sh-head">
+    <h2 class="m-text-3" id="shows-title" data-8b-motion="rise">Moments Beyond the Journey</h2>
+    <p class="m-text">Photographs from the road: the light, the wildlife, the water and the people who make a place worth remembering.</p>
+  </div>
+  <div class="sh-pin">
+    <div class="sh-view">
+      <ul class="sh-track">
+        <li class="m-card"><img style="background:#3f3a2c" class="m-card__img" src="Pictures/CarUsedinTourism.jpeg" width="1600" height="1067" alt="A tourism vehicle on the road in Rwanda" loading="lazy"><span class="m-badge-2 m-card__top">Akagera</span><p class="m-text-5 m-card__title">On the road into the park, ready for the day</p></li>
+        <li class="m-card"><img style="background:#2f4335" class="m-card__img" src="Pictures/Houseintourism.jpeg" width="1600" height="2400" alt="A house surrounded by greenery in Rwanda" loading="lazy"><span class="m-badge-2 m-card__top">Rwanda</span><p class="m-text-5 m-card__title">A quiet place to pause in the green hills</p></li>
+        <li class="m-card"><img style="background:#6b6047" class="m-card__img" src="Pictures/Buffalo.jpeg" width="1600" height="1067" alt="A buffalo in Akagera National Park" loading="lazy"><span class="m-badge-2 m-card__top">Akagera</span><p class="m-text-5 m-card__title">Wildlife on the plain, at its own pace</p></li>
+        <li class="m-card"><img style="background:#4a5f43" class="m-card__img" src="Pictures/LakeKivu.jpeg" width="1600" height="1067" alt="A view over Lake Kivu" loading="lazy"><span class="m-badge-2 m-card__top">Lake Kivu</span><p class="m-text-5 m-card__title">Still water and wide skies on the western shore</p></li>
+        <li class="m-card"><img style="background:#5b5b4f" class="m-card__img" src="Pictures/Gorillas.jpeg" width="1600" height="2400" alt="A gorilla in the forest" loading="lazy"><span class="m-badge-2 m-card__top">Volcanoes</span><p class="m-text-5 m-card__title">A close encounter in the forest, at their pace</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- promise: yellow panel: the difference between a tour and a journey, four crossed-out shortcuts against what Trip Crafter actually does -->
+<section id="promise" data-8b-section="promise" aria-labelledby="promise-title">
+  <h2 class="m-text-2 pr-title" id="promise-title" data-8b-motion="rise">More Than Just a Tour. A Meaningful Experience.</h2>
+  <p class="m-text pr-lead">The difference is not the vehicle or the hotel list. It is one tour operator who knows the country, plans around you, and tells you honestly what is worth your time.</p>
+  <div class="pr-cols" aria-hidden="true"><span class="m-text-4">What you won't get</span><span class="m-text-4">What you will</span></div>
+  <ul class="pr-rows">
+    <li><span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span><s class="m-text-5 pr-old">A coach full of strangers<span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span></s><span class="m-text-5">A private journey for you and your group.</span></li>
+    <li><span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span><s class="m-text-5 pr-old">A fixed itinerary you cannot change<span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span></s><span class="m-text-5">A plan built around your interests, adjusted as we go.</span></li>
+    <li><span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span><s class="m-text-5 pr-old">A tour operator reading from a script<span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span></s><span class="m-text-5">Context, conversation and the people behind each place.</span></li>
+    <li><span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span><s class="m-text-5 pr-old">Rushed stops and photo-only moments<span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span></s><span class="m-text-5">Time to stay when somewhere is worth staying.</span></li>
+  </ul>
+</section>
+
+<!-- network: black section with giant place names and a yellow tag for each (animation: scene:network) -->
+<section id="network" data-8b-section="network" aria-labelledby="network-title">
+  <div class="nw-head">
+    <div>
+      <svg class="nw-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M5.5 9.5h21M5.5 22.5h21"/></svg>
+      <h2 class="m-text-3" id="network-title">Rwanda first. Then the region.</h2>
+    </div>
+    <p class="m-text">Rwanda is home, and the journeys here are the ones I know best. Wider East African plans are talked through honestly, and arranged only where it is right.</p>
+  </div>
+  <ul class="nw-rows">
+    <li class="nw-row"><span class="m-text-3 nw-city">Rwanda</span><span class="m-badge-3 nw-tag">Kigali, parks &amp; lakes · home</span></li>
+    <li class="nw-row"><span class="m-text-3 nw-city">Uganda</span><span class="m-badge-3 nw-tag">Gorillas &amp; lakes · on request</span></li>
+    <li class="nw-row"><span class="m-text-3 nw-city">Kenya</span><span class="m-badge-3 nw-tag">Savanna &amp; coast · on request</span></li>
+    <li class="nw-row"><span class="m-text-3 nw-city">Tanzania</span><span class="m-badge-3 nw-tag">Northern circuit · on request</span></li>
+    <li class="nw-row"><span class="m-text-3 nw-city">DR Congo</span><span class="m-badge-3 nw-tag">Virunga · on request</span></li>
+  </ul>
+</section>
+
+<!-- faq: heading with a short line beside six questions as native <details> -->
+<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+  <div class="fq-head">
+    <h2 class="m-text-3" id="faq-title" data-8b-motion="rise">Before You Begin Your Journey</h2>
+    <p class="m-text">Practical answers from travellers planning their first trip. Anything else, ask directly and you will get a straight reply.</p>
+  </div>
+  <div class="fq-list">
+    <details class="fq-item"><summary class="m-text-5">How can I book a tour with Trip Crafter?</summary><p class="m-text fq-answer">Send the inquiry form on this page, a WhatsApp message or an email with your dates and interests. You will get a reply with availability, a suggested route and a clear price before anything is confirmed.</p></details>
+    <details class="fq-item"><summary class="m-text-5">Which destinations can I explore?</summary><p class="m-text fq-answer">Kigali, Volcanoes National Park, Akagera National Park, Nyungwe National Park, Lake Kivu and Musanze are the places most journeys are built around. Others can be added when they suit your route and your time.</p></details>
+    <details class="fq-item"><summary class="m-text-5">Can I request a personalised itinerary?</summary><p class="m-text fq-answer">Yes, and most trips start that way. Tell me how many days you have, what you most want to see and how much walking or driving suits you, and the plan is built from that rather than from a fixed package.</p></details>
+    <details class="fq-item"><summary class="m-text-5">Can I arrange a private tour?</summary><p class="m-text fq-answer">Yes. Journeys are arranged for you and your group, whether you travel alone, as a couple, with family or with friends. The pace and the stops stay yours.</p></details>
+    <details class="fq-item"><summary class="m-text-5">What should I prepare before travelling?</summary><p class="m-text fq-answer">Comfortable walking shoes, layers for cool mornings at altitude, a rain jacket in the wet seasons, sunscreen, and your passport for park permits. Once the route is agreed you get a short list written for your dates and destinations.</p></details>
+    <details class="fq-item"><summary class="m-text-5">Do you offer tours beyond Rwanda?</summary><p class="m-text fq-answer">Rwanda is where we guide and what we know best. If your plans include other East African countries, tell us what you have in mind: we will be honest about what can be arranged and what is better handled by a colleague there.</p></details>
+  </div>
+</section>
+
+<!-- contact: checker flag, "Your Next Adventure Starts Here.", contact details and an inquiry form -->
+<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+  <div class="ct-flag" aria-hidden="true"><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span><span class="ct-cell"></span></div>
+  <div class="ct-grid">
+    <div class="ct-intro">
+      <h2 class="m-text-3" id="contact-title" data-8b-motion="rise">Your Next Adventure Starts Here.</h2>
+      <p class="m-text">Whether you&#8217;re planning your first visit to Rwanda or exploring more of East Africa, let&#8217;s start planning a memorable journey.</p>
+      <dl class="ct-details">
+        <div><dt class="m-text-4">WhatsApp</dt><dd class="m-text"><a data-8b-placeholder="whatsapp" class="m-link" href="https://wa.me/250786035484">+250 786 035 484</a></dd></div>
+        <div><dt class="m-text-4">Email</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link" href="mailto:byoserwanda8@gmail.com">byoserwanda8@gmail.com</a></dd></div>
+        <div><dt class="m-text-4">Based in</dt><dd class="m-text">Kigali, Rwanda</dd></div>
+        <div><dt class="m-text-4">Tours</dt><dd class="m-text">Rwanda &amp; East Africa</dd></div>
+      </dl>
+      <a data-8b-placeholder="whatsapp" class="m-btn-3" style="margin-top:20px" href="https://wa.me/250786035484?text=Hello%20Trip%20Crafter%2C%20I%27d%20like%20to%20plan%20a%20tour.">Book on WhatsApp</a>
+    </div>
+    <form class="ct-form" action="#" method="post" novalidate data-8b-placeholder="form" data-whatsapp="250786035484" data-email="byoserwanda8@gmail.com">
+      <label class="m-field"><span class="m-field__label">Full name</span><input class="m-field__input" name="name" type="text" autocomplete="name" required></label>
+      <label class="m-field"><span class="m-field__label">Email</span><input class="m-field__input" name="email" type="email" autocomplete="email" required></label>
+      <label class="m-field"><span class="m-field__label">Phone / WhatsApp</span><input class="m-field__input" name="phone" type="tel" autocomplete="tel"></label>
+      <label class="m-field"><span class="m-field__label">Preferred destination</span><select class="m-field__input" name="destination"><option value="">Not sure yet</option><option>Kigali</option><option>Volcanoes National Park</option><option>Akagera National Park</option><option>Nyungwe National Park</option><option>Lake Kivu</option><option>Musanze</option><option>East Africa / multi-country</option></select></label>
+      <label class="m-field"><span class="m-field__label">Travel date</span><input class="m-field__input" name="date" type="date"></label>
+      <label class="m-field"><span class="m-field__label">Travellers</span><input class="m-field__input" name="travellers" type="number" min="1" max="40" step="1" value="2" inputmode="numeric"></label>
+      <label class="m-field"><span class="m-field__label">Message</span><textarea class="m-field__input" name="message" rows="4" required placeholder="How many days do you have, and what would you most like to see?"></textarea></label>
+      <div class="ct-send">
+        <button class="m-btn" type="submit"><span class="m-btn__label">Send Tour Inquiry</span><svg class="m-btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 5v7H5"/></svg></button>
+        <p class="m-text ct-status" role="status" aria-live="polite" data-sent="Your inquiry is ready in WhatsApp. Press send there and I will reply." data-missing="Please add your name, a valid email and a short message."></p>
+      </div>
+      <p class="m-text" style="grid-column:1/-1;color:var(--color-5);font-size:12.5px;margin-top:-4px">Your details are only used to answer this inquiry.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- footer: black footer: one line about the tour operator, three link columns, social pills, a hairline, a large wordmark and the base line -->
+<footer id="site-footer" data-8b-section="footer">
+  <div class="ft-cols">
+    <div>
+      <p class="m-text ft-lead">Landscapes, wildlife, culture and the stories that connect them, guided by someone who lives here.</p>
+      <p class="m-text-4" style="margin-top:14px;color:var(--color-3)">Discover more. Experience more. Travel East Africa.</p>
+    </div>
+    <div><h2 class="m-text-4">Explore</h2><ul class="ft-links"><li><a class="m-link" href="#board">Destinations</a></li><li><a class="m-link" href="#spotted">Experiences</a></li><li><a class="m-link" href="#develop">About</a></li><li><a class="m-link" href="#shows">Gallery</a></li><li><a class="m-link" href="#faq">Questions</a></li></ul></div>
+    <div><h2 class="m-text-4">Plan</h2><ul class="ft-links"><li><a class="m-link" href="#method">The journey</a></li><li><a data-8b-placeholder="whatsapp" class="m-link" href="https://wa.me/250786035484">WhatsApp</a></li><li><a data-8b-placeholder="email" class="m-link" href="mailto:byoserwanda8@gmail.com">byoserwanda8@gmail.com</a></li><li><a class="m-link" href="#contact">Send an inquiry</a></li></ul></div>
+    <div><h2 class="m-text-4">Follow</h2><ul class="ft-social"><li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.facebook.com/profile.php?id=61550715645878" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a></li><li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.instagram.com/trip_crafter_/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li></ul></div>
+  </div>
+  <span class="m-rule" aria-hidden="true" data-8b-motion="rule"></span>
+  <p class="ft-mark" style="--len:11" aria-hidden="true">TRIPCRAFTER</p>
+  <div class="ft-base"><span>© 2026 Trip Crafter. · Designed and Developed by <a href="https://icetechrwanda.com/" style="color:inherit">Ice Tech Rwanda</a></span><span>Kigali, Rwanda · Tour operator</span></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+<script data-8b-part="section-script:site-nav">
+(() => {
+  const nav = document.getElementById('site-nav');
+  const toggle = nav.querySelector('.nv-menu');
+  const overlay = document.getElementById('nv-overlay');
+  const close = overlay.querySelector('.nv-close');
+  let last = window.scrollY, run = 0;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY, d = y - last;
+    last = y;
+    if (nav.classList.contains('is-open')) return;
+    if (y < 80) { nav.classList.remove('is-hidden'); run = 0; return; }
+    run = Math.sign(d) === Math.sign(run) ? run + d : d;
+    if (run > 12) nav.classList.add('is-hidden');
+    else if (run < -12) nav.classList.remove('is-hidden');
+  }, { passive: true });
+  const setOpen = open => {
+    nav.classList.toggle('is-open', open);
+    nav.classList.remove('is-hidden');
+    overlay.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    if (open) { window.lenis?.stop(); close.focus(); } else { window.lenis?.start(); toggle.focus(); }
+  };
+  toggle.addEventListener('click', () => setOpen(true));
+  close.addEventListener('click', () => setOpen(false));
+  overlay.addEventListener('click', event => { if (event.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !overlay.hidden) setOpen(false); });
+})();
+</script>
+
+<script data-8b-part="section-script:contact">
+(() => {
+  const form = document.querySelector('#contact .ct-form');
+  if (!form) return;
+  const status = form.querySelector('.ct-status');
+  const whatsapp = (form.dataset.whatsapp || '').replace(/\D/g, '');
+  const email = form.dataset.email || '';
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  const compose = () => {
+    const data = new FormData(form);
+    const lines = ['Hello Trip Crafter, I would like to plan a tour.', '', `Name: ${data.get('name') || ''}`, `Email: ${data.get('email') || ''}`];
+    if (data.get('phone')) lines.push(`Phone / WhatsApp: ${data.get('phone')}`);
+    if (data.get('destination')) lines.push(`Preferred destination: ${data.get('destination')}`);
+    if (data.get('date')) lines.push(`Travel date: ${data.get('date')}`);
+    if (data.get('travellers')) lines.push(`Travellers: ${data.get('travellers')}`);
+    lines.push('', `Message: ${data.get('message') || ''}`);
+    return lines.join('\n');
+  };
+
+  form.addEventListener('input', event => { event.target.removeAttribute('aria-invalid'); });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const required = ['name', 'email', 'message'];
+    const invalid = required.filter(key => {
+      const field = form.elements[key];
+      const value = field.value.trim();
+      const bad = !value || (key === 'email' && !emailPattern.test(value));
+      field.setAttribute('aria-invalid', bad ? 'true' : 'false');
+      return bad;
+    });
+    if (invalid.length) {
+      status.textContent = status.dataset.missing;
+      status.dataset.state = 'err';
+      form.elements[invalid[0]].focus();
+      return;
+    }
+    const text = compose();
+    if (whatsapp) {
+      const opened = window.open(`https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      status.textContent = opened ? status.dataset.sent : 'Your browser blocked the WhatsApp window. Use the WhatsApp button instead.';
+      status.dataset.state = opened ? 'ok' : 'err';
+      return;
+    }
+    if (email) {
+      window.location.href = `mailto:${email}?subject=${encodeURIComponent('Tour inquiry')}&body=${encodeURIComponent(text)}`;
+      status.textContent = status.dataset.sent;
+      status.dataset.state = 'ok';
+      return;
+    }
+    status.textContent = 'This form has no destination yet. Please use WhatsApp or email.';
+    status.dataset.state = 'err';
+  });
+
+  const date = form.elements.date;
+  if (date) {
+    const now = new Date();
+    date.min = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  }
+})();
+</script>
+<script data-8b-part="motion-queue">
+(() => {
+  'use strict';
+  const fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+  const parsed = document.readyState === 'loading' ? new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true })) : Promise.resolve();
+  const ready = () => Promise.all([fonts, parsed]).then(() => firsts);
+  const nextTask = () => window.scheduler?.yield?.() ?? new Promise(resolve => setTimeout(resolve));
+  const refresh = () => {
+    if (typeof window.refreshScroll === 'function') return window.refreshScroll();
+    window.ScrollTrigger?.sort(); window.ScrollTrigger?.refresh();
+  };
+  const run = (setup, name) => {
+    for (const trigger of window.ScrollTrigger?.getAll() || []) if (!trigger.end && window.ScrollTrigger.getAll().includes(trigger)) trigger.refresh(0, 1);
+    const context = window.gsap.context(() => {});
+    const log = new MutationObserver(() => {});
+    log.observe(document.documentElement, { attributes: true, attributeOldValue: true, subtree: true });
+    let failure = null, records;
+    try { context.add(() => { try { setup(); } catch (error) { failure = error; } }); }
+    finally { records = log.takeRecords(); log.disconnect(); }
+    if (!failure) return true;
+    try { context.revert(); } catch (error) { console.error(name, 'revert failed', error); }
+    for (const { target, attributeName, oldValue } of records.reverse()) {
+      const now = target.getAttribute(attributeName);
+      if (oldValue == null) { if (now != null) target.removeAttribute(attributeName); }
+      else if (now !== oldValue) target.setAttribute(attributeName, oldValue);
+    }
+    console.error(name, failure);
+    return false;
+  };
+  let firsts = Promise.resolve(), tail = null, pending = 0, lazy = null, building = 0, firstCount = 0;
+  window.motionReady = ready();
+  parsed.then(() => { if (firstCount && !tail) firsts.then(refresh); });
+  window.queueMotion = (setup, { first = false, near, id } = {}) => {
+    if (!window.gsap || typeof setup !== 'function') return;
+    const name = id || document.currentScript?.getAttribute('data-8b-part') || 'motion';
+    if (near instanceof Element && window.IntersectionObserver) {
+      const watch = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        watch.disconnect();
+        building++;
+        lazy = (lazy || ready()).then(nextTask).then(() => run(setup, name)).finally(() => { if (!--building) refresh(); });
+      }, { rootMargin: '100% 0px' });
+      watch.observe(near);
+      return;
+    }
+    if (first) { firstCount++; firsts = firsts.then(() => fonts).then(() => { if (!run(setup, name)) refresh(); }); }
+    else {
+      pending++;
+      tail = (tail || ready()).then(nextTask).then(() => run(setup, name))
+        .finally(() => { if (!--pending) refresh(); });
+    }
+    window.motionReady = Promise.all([firsts, tail]);
+  };
+})();
+</script>
+<script data-8b-part="page-init">
+gsap.registerPlugin(ScrollTrigger, SplitText);
+function refreshScroll() {
+  ScrollTrigger.sort();
+  ScrollTrigger.refresh();
+}
+gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+  const nav = document.getElementById('site-nav');
+  const lenis = window.lenis = new Lenis({ lerp: 0.09, anchors: { offset: -(nav.offsetHeight + 8) } });
+  const tick = time => lenis.raf(time * 1000);
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(tick);
+  gsap.ticker.lagSmoothing(0);
+  return () => { gsap.ticker.remove(tick); gsap.ticker.lagSmoothing(500, 33); lenis.destroy(); window.lenis = null; };
+});
+</script>
+<script data-8b-part="motion">
+const effects = {
+  rule(element, vars = {}) {
+    return gsap.fromTo(element, { scaleX: 0 }, { scaleX: 1, transformOrigin: '0% 50%', duration: 1.1, ease: 'power3.out', ...vars });
+  },
+  develop(element, vars = {}) {
+    return gsap.fromTo(element, { filter: 'grayscale(1) brightness(0.72)' }, { filter: 'grayscale(0) brightness(1)', ease: 'none', ...vars });
+  },
+  rise(element, vars = {}) {
+    const split = SplitText.create(element, { type: 'lines', mask: 'lines' });
+    return gsap.from(split.lines, { yPercent: 110, duration: 0.95, ease: 'power3.out', stagger: 0.08, ...vars, onComplete: () => split.revert() });
+  },
+  spot(element, vars = {}) {
+    return gsap.fromTo(element, { scale: 0 }, { scale: 1, duration: 0.7, ease: 'back.out(2.6)', ...vars });
+  }
+};
+const effectTriggers = {
+  rule: { start: 'top 94%', once: true },
+  develop: { start: 'top 96%', end: 'center 52%', scrub: true },
+  rise: { start: 'top 90%', once: true },
+  spot: { start: 'top 90%', once: true }
+};
+document.querySelectorAll('[data-8b-section]').forEach(section => {
+  Object.keys(effectTriggers).forEach(name => {
+    const elements = [...section.querySelectorAll(`[data-8b-motion~="${name}"]`)];
+    if (!elements.length) return;
+    const id = `effect:${name}:${section.id}`;
+    queueMotion(() => gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+      elements.forEach((element, index) => {
+        const config = effectTriggers[name];
+        ScrollTrigger.create({ id: `${id}:${index}`, trigger: element, ...config, animation: effects[name](element, config.scrub ? {} : { paused: true }) });
+      });
+    }), { first: section.getBoundingClientRect().top < innerHeight, id });
+  });
+});
+</script>
+
+<script data-8b-part="scene:board">
+queueMotion(() => {
+  gsap.matchMedia().add({ wide: '(prefers-reduced-motion: no-preference) and (min-width: 901px)', narrow: '(prefers-reduced-motion: no-preference) and (max-width: 900px)' }, context => {
+    const section = document.getElementById('board');
+    const items = [...section.querySelectorAll('.bd-item')];
+    const photos = [...section.querySelectorAll('.bd-photo')];
+    const count = Math.min(items.length, photos.length);
+    const line = context.conditions.wide ? '50%' : '80%';
+    section.setAttribute('data-staged', '');
+    const names = items.map(item => item.querySelector('.bd-name'));
+    let active = -1;
+    const setActive = index => {
+      if (index === active) return;
+      active = index;
+      items.forEach((item, i) => item.classList.toggle('is-on', i === index));
+      names.forEach((name, i) => gsap.to(name, { x: i === index ? '0.72em' : 0, duration: 0.5, ease: 'power3.out', overwrite: true }));
+    };
+    const timeline = gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: { id: 'board', trigger: section.querySelector('.bd-names'), start: `top ${line}`, end: `bottom ${line}`, scrub: 0.4, invalidateOnRefresh: true, onUpdate: self => setActive(self.isActive ? Math.min(count - 1, Math.floor(self.progress * count)) : -1), onLeave: () => setActive(-1), onLeaveBack: () => setActive(-1) }
+    });
+    timeline.to({}, { duration: count }, 0);
+    for (let i = 1; i < count; i++) {
+      timeline
+        .fromTo(photos[i], { clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(75% at 50% 50%)', duration: 0.45, ease: 'power2.inOut' }, i - 0.25)
+        .set(photos[i], { clipPath: 'none' }, i + 0.2)
+        .fromTo(photos[i].querySelector('img'), { scale: 1.22 }, { scale: 1, duration: 0.6, ease: 'power2.out' }, i - 0.25);
+    }
+    return () => {
+      section.removeAttribute('data-staged');
+      items.forEach(item => item.classList.remove('is-on'));
+    };
+  });
+}, { id: 'board' });
+</script>
+<script data-8b-part="scene:method">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('method');
+    const track = section.querySelector('.md-track');
+    const rail = section.querySelector('.md-rail');
+    const line = rail.querySelector('.md-line');
+    const spot = rail.querySelector('.md-spot');
+    const steps = [...section.querySelectorAll('.md-step')];
+    const timeline = gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: { id: 'method', trigger: track, start: 'top 62%', end: 'bottom 62%', scrub: 0.5, invalidateOnRefresh: true }
+    });
+    timeline
+      .fromTo(line, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1 }, 0)
+      .set(line, { clipPath: 'none' }, 1)
+      .fromTo(spot, { x: () => -0.56 * rail.offsetWidth, y: () => -rail.offsetHeight }, { x: 0, y: 0, duration: 1 }, 0);
+    steps.forEach((step, i) => {
+      timeline.fromTo(step, { opacity: 0.2 }, { opacity: 1, duration: 0.08 }, Math.max(0, (i + 0.5) / steps.length - 0.1));
+    });
+  });
+}, { id: 'method' });
+</script>
+<script data-8b-part="scene:develop">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('develop');
+    const sheet = section.querySelector('.dv-sheet');
+    const frames = [...sheet.querySelectorAll('.dv-frame')];
+    const mark = sheet.querySelector('.dv-mark rect');
+    const note = section.querySelector('.dv-note');
+    section.setAttribute('data-staged', '');
+    const toPile = frame => ({
+      x: sheet.clientWidth / 2 - (frame.offsetLeft + frame.offsetWidth / 2),
+      y: sheet.clientHeight / 2 - (frame.offsetTop + frame.offsetHeight / 2)
+    });
+    const timeline = gsap.timeline({
+      defaults: { ease: 'power2.inOut' },
+      scrollTrigger: { id: 'develop', trigger: section.querySelector('.dv-pin'), start: 'top 35%', end: 'bottom bottom', scrub: 0.6, invalidateOnRefresh: true }
+    });
+    frames.forEach((frame, i) => {
+      timeline.fromTo(frame, { x: () => toPile(frame).x, y: () => toPile(frame).y, rotation: ((i * 37) % 19) - 9, scale: 1.12 }, { x: 0, y: 0, rotation: 0, scale: 1, duration: 1 }, i * 0.3);
+    });
+    if (mark) timeline.fromTo(mark, { strokeDashoffset: 1 }, { autoRound: false, strokeDashoffset: 0, duration: 0.9, ease: 'power1.inOut' }, '>-0.1');
+    timeline
+      .fromTo(note, { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.6, ease: 'power2.out' }, '<0.3')
+      .to({}, { duration: 0.5 });
+    return () => section.removeAttribute('data-staged');
+  });
+}, { id: 'develop' });
+</script>
+<script data-8b-part="scene:shows">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('shows');
+    const pin = section.querySelector('.sh-pin');
+    const view = section.querySelector('.sh-view');
+    const track = section.querySelector('.sh-track');
+    const cards = [...track.querySelectorAll('.m-card')];
+    section.setAttribute('data-staged', '');
+    const distance = () => Math.max(0, track.scrollWidth - view.clientWidth + 2 * parseFloat(getComputedStyle(view).paddingLeft));
+    const setDistance = () => pin.style.setProperty('--sh-dist', `${distance()}px`);
+    setDistance();
+    const timeline = gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: { id: 'shows', trigger: pin, start: 'top top', end: 'bottom bottom', scrub: 0.5, invalidateOnRefresh: true, onRefreshInit: setDistance }
+    });
+    timeline.fromTo(track, { x: 0 }, { x: () => -distance(), duration: 1 }, 0);
+    const span = track.scrollWidth || 1;
+    cards.forEach(card => {
+      const at = Math.min(0.85, Math.max(0, (card.offsetLeft - view.clientWidth * 0.55) / span));
+      timeline.add(effects.develop(card.querySelector('.m-card__img'), { duration: 0.22 }), at);
+    });
+    return () => { section.removeAttribute('data-staged'); pin.style.removeProperty('--sh-dist'); };
+  });
+}, { id: 'shows' });
+</script>
+<script data-8b-part="scene:network">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('network');
+    const rows = [...section.querySelectorAll('.nw-row')];
+    const drift = () => (window.innerWidth <= 900 ? 10 : 28);
+    rows.forEach((row, i) => {
+      const city = row.querySelector('.nw-city');
+      const tag = row.querySelector('.nw-tag');
+      const direction = i % 2 ? -1 : 1;
+      gsap.timeline({
+        defaults: { ease: 'none' },
+        scrollTrigger: { id: `network:row-${i}`, trigger: row, start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true }
+      })
+        .fromTo(city, { x: () => -drift() * direction }, { x: () => drift() * direction, duration: 1 }, 0)
+        .fromTo(tag, { x: () => -(tag.offsetLeft - city.offsetLeft) }, { x: 0, duration: 0.5, ease: 'power2.out' }, 0);
+    });
+  });
+}, { id: 'network' });
+</script>
+<script data-8b-part="scene:contact">
+queueMotion(() => {
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const section = document.getElementById('contact');
+    const flag = section.querySelector('.ct-flag');
+    const cells = flag.querySelectorAll('.ct-cell');
+    const columns = getComputedStyle(flag).gridTemplateColumns.split(' ').length;
+    gsap.timeline({ scrollTrigger: { id: 'contact', trigger: flag, start: 'top 92%', end: 'bottom 40%', scrub: 0.5 } })
+      .fromTo(cells, { scaleY: 0, scaleX: 0.4 }, { scaleY: 1, scaleX: 1, duration: 0.5, ease: 'power2.out', stagger: { grid: [Math.ceil(cells.length / columns), columns], from: 'start', amount: 1.2 } });
+  });
+}, { id: 'contact' });
+</script>
+</body>
+</html>
