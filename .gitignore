@@ -1,2 +1,4 @@
 .freebuff/
 .DS_Store
+.vercel
+.vercel/
